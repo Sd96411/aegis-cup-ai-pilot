@@ -1,0 +1,2 @@
+2 p2_gun_kill 5715 frames  mean 0.351 ms  p99 0.463 ms  max 0.957 ms
+CPU: Intel i7-9750H, Python 3.12.10, 2026-12-24

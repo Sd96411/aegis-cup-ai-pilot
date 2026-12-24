@@ -1,0 +1,10 @@
+# 從原始 log 擷取的可讀摘要行（原始 log 因主控台編碼混雜未收錄）
+== 官方 Apex 530000 vs V18（確認區）
+== cand: 61/80 crash 0 G 0.00 W:{'advantage_points': 58, 'op_crash': 1, 'me_gun_kill': 2} L:{'advantage_points': 13, 'op_gun_kill': 5, 'collision': 1}
+== base: 42/80 crash 0 G 0.00 W:{'advantage_points': 36, 'me_gun_kill': 5, 'collision': 1} L:{'advantage_points': 33, 'op_gun_kill': 5}
+wall done
+== 官方 Apex 540000 vs V18（確認區）
+== cand: 51/80 crash 0 G 0.00 W:{'advantage_points': 48, 'op_crash': 2, 'me_gun_kill': 1} L:{'advantage_points': 21, 'collision': 2, 'op_gun_kill': 6}
+== base: 28/80 crash 0 G 0.00 W:{'advantage_points': 24, 'me_gun_kill': 3, 'collision': 1} L:{'advantage_points': 48, 'collision': 1, 'op_gun_kill': 3}
+wall done
+== 完

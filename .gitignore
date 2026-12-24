@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+logs/
+.env
+# 主辦方檔案不入庫
+envs/
+aircraft/
+player1_Loadmodel.py
+*.exe
+*.pdf
+model/

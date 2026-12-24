@@ -1,0 +1,73 @@
+# 從原始 log 擷取的可讀摘要行（原始 log 因主控台編碼混雜未收錄）
+== 0 等價檢查（應 = sw17c U25k3：S1 4/10 幀 83/0、S2 16/40 幀 773/762）
+== 1 固定14 vs V16
+wall done
+== 2 官方 Apex 470000 vs V16
+== cand: 29/80 crash 0 G 0.00 W:{'me_gun_kill': 1, 'advantage_points': 25, 'op_crash': 3} L:{'op_gun_kill': 16, 'advantage_points': 34, 'collision': 1}
+== base: 8/80 crash 1 G 0.00 W:{'op_crash': 5, 'advantage_points': 2, 'me_gun_kill': 1} L:{'op_gun_kill': 31, 'advantage_points': 33, 'collision': 7, 'me_crash': 1}
+wall done
+== 2b 官方 Ace 470000 vs V16
+== cand: 79/80 crash 0 G 0.00 W:{'me_gun_kill': 50, 'advantage_points': 10, 'op_crash': 19} L:{'op_gun_kill': 1}
+== base: 75/80 crash 0 G 0.00 W:{'me_gun_kill': 49, 'advantage_points': 12, 'collision': 2, 'op_crash': 12} L:{'advantage_points': 4, 'op_gun_kill': 1}
+wall done
+== 2c 官方 SAC 470000 vs V16
+Could not deserialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+== cand: 80/80 crash 0 G 0.00 W:{'me_gun_kill': 78, 'advantage_points': 2} L:{}
+== base: 80/80 crash 0 G 0.00 W:{'me_gun_kill': 79, 'op_crash': 1} L:{}
+wall done
+== 3 新種子200 samealt (480000)
+== cand: 62/200 crash 0 G 0.00 W:{'me_gun_kill': 30, 'advantage_points': 23, 'collision': 4, 'op_crash': 5} L:{'op_gun_kill': 89, 'collision': 23, 'advantage_points': 26}
+== base: 62/200 crash 0 G 0.00 W:{'me_gun_kill': 30, 'advantage_points': 23, 'collision': 4, 'op_crash': 5} L:{'op_gun_kill': 89, 'collision': 23, 'advantage_points': 26}
+wall done
+== 4 聯賽
+Gym
+Gym
+Gym
+Gym
+== 5 full
+entry -> ChallengerPilotV18
+Could not deserialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+erialize object lr_schedule. Consider using `custom_objects` argument to replace this object.
+Exception: code() argument 13 must be str, not int
+  warnings.warn(
+Gym
+     JSBSim Flight Dynamics Model v1.3.3 [GitHub build 2002/commit 66f7fafc07fe13e7ede9db20873030fed2881713] Oct 16 2026 00:36:23
+            [JSBSim-ML v2.0]
+JSBSim startup beginning ...
+  Official SAC Head-On 3000    winner=P1 collision           3.0s gun 2.47/1.65 score 24832/16660
+  Official SAC Head-On 6000    winner=P1 p1_gun_kill        74.2s gun 3.00/0.00 score 86595/501
+  Official SAC Head-On 9000    winner=P1 p1_gun_kill        36.8s gun 3.00/0.00 score 88408/375
+  Official SAC Offset 6000     winner=P1 p1_gun_kill        95.9s gun 3.00/0.00 score 82997/848
+  Official SAC Beam 6000       winner=P1 p1_gun_kill       118.9s gun 3.00/0.00 score 83748/355
+  Official SAC Perch Off 3000  winner=P1 p1_gun_kill         4.8s gun 3.00/0.00 score 90037/0
+  Official SAC Perch Def 3000  winner=P1 p1_gun_kill       204.2s gun 3.00/0.00 score 70869/5817
+  --> Official SAC: 7/7 wins
+  AcePilot     Head-On 3000    winner=P1 collision           3.0s gun 2.50/2.50 score 25167/25167
+  AcePilot     Head-On 6000    winner=P1 collision           5.6s gun 2.30/2.30 score 23294/23293
+  AcePilot     Head-On 9000    winner=P1 collision           8.0s gun 2.10/2.10 score 21353/21353
+  AcePilot     Offset 6000     winner=P2 p2_gun_kill        79.9s gun 0.00/3.00 score 264/86534
+  AcePilot     Beam 6000       winner=P1 p1_gun_kill       119.8s gun 3.00/0.00 score 82766/346
+  AcePilot     Perch Off 3000  winner=P1 p1_gun_kill        12.5s gun 3.00/0.00 score 89924/0
+  AcePilot     Perch Def 3000  winner=P2 advantage_points  300.0s gun 0.00/0.97 score 3206/20842
+  --> AcePilot: 5/7 wins
+56/56 checks passed
+== 完
